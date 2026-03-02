@@ -1,0 +1,16 @@
+Address
+Interface      IP Address             Status     Protocol         MTU   Owner  
+-------------- ---------------------- ---------- ------------ --------- -------
+Ethernet1      172.31.200.1/31        up         up              9214          
+Ethernet2      172.31.200.3/31        up         up              9214          
+Loopback0      192.168.200.3/32       up         up             65535          
+Loopback1      192.168.202.3/32       up         up             65535          
+Loopback10     10.255.10.3/32         up         up             65535          
+Loopback20     10.255.20.3/32         up         up             65535          
+Management0    172.100.100.121/24     up         up              1500          
+Vlan120        10.1.20.1/24           up         up              1500          
+Vlan121        10.1.21.1/24           up         up              1500          
+Vlan1006       unassigned             up         up              9164          
+Vlan1199       unassigned             up         up              9164          
+Vlan4093       10.255.252.0/31        up         up              9214          
+Vlan4094       10.255.251.0/31        up         up              9214

@@ -1,0 +1,131 @@
+---
+dc1-border-leaf1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.13
+dc1-border-leaf2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.14
+dc1-leaf1a:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.101
+dc1-leaf1b:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.102
+dc1-leaf2a:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.103
+dc1-leaf2b:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.104
+dc1-spine1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.11
+dc1-spine2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.12
+dc2-border-leaf1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.23
+dc2-border-leaf2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.24
+dc2-leaf1a:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.121
+dc2-leaf1b:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.122
+dc2-leaf2a:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.123
+dc2-leaf2b:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.124
+dc2-spine1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.21
+dc2-spine2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.22
+wan:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.30
+dc1-client1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.111
+dc1-client2:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.112
+dc1-client3:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.113
+dc1-client4:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.114
+dc1-client5:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.115
+dc2-client1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.131
+dc2-client2:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.132
+dc2-client3:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.133
+dc2-client4:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.100.100.134

@@ -1,0 +1,12 @@
+---
+- name: Apply EVPN configs to cEOS lab
+  hosts: all
+  gather_facts: no
+  vars_files:
+    - group_vars/all.yml
+  tasks:
+    - name: Push configuration from template
+      ansible.builtin.template:
+        src: ../../ceos_lab_template/ceos.cfg.tpl
+        dest: /mnt/flash/startup-config
+      delegate_to: "{{ inventory_hostname }}"

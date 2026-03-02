@@ -1,0 +1,22 @@
+Interface                      Status         Protocol           Description
+Et1                            up             up                 P2P_DC2_SPINE1_Ethernet1
+Et2                            up             up                 P2P_DC2_SPINE2_Ethernet1
+Et3                            up             up                 MLAG_DC2_LEAF1B_Ethernet3
+Et4                            up             up                 MLAG_DC2_LEAF1B_Ethernet4
+Et5                            up             up                 SERVER_dc2-server01_Eth1
+Et6                            up             up                 SERVER_dc2-server02_Eth1
+Lo0                            up             up                 ROUTER_ID
+Lo1                            up             up                 VXLAN_TUNNEL_SOURCE
+Lo10                           up             up                 DIAG_VRF_RED
+Lo20                           up             up                 DIAG_VRF_BLUE
+Ma0                            up             up                 
+Po3                            up             up                 MLAG_DC2_LEAF1B_Port-Channel3
+Po5                            up             up                 PortChannel5
+Po6                            up             up                 PortChannel6
+Vl120                          up             up                 VRF_RED_VLAN_120
+Vl121                          up             up                 VRF_BLUE_VLAN_121
+Vl1006                         up             up                 
+Vl1199                         up             up                 
+Vl4093                         up             up                 MLAG_L3
+Vl4094                         up             up                 MLAG
+Vx1                            up             up                 DC2_LEAF1A_VTEP

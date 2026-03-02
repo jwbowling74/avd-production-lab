@@ -1,0 +1,1725 @@
+{
+  "name": "evpnl3gw",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "ceos_clab",
+        "bridge": "br-e8b00ee36458",
+        "ipv4-subnet": "172.100.100.0/24",
+        "ipv4-gw": "172.100.100.1",
+        "ipv6-subnet": "2001:172:100:100::/80",
+        "ipv6-gw": "2001:172:100:100::1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "dc1-border-leaf1": {
+      "index": "0",
+      "shortname": "dc1-border-leaf1",
+      "longname": "clab-evpnl3gw-dc1-border-leaf1",
+      "fqdn": "dc1-border-leaf1.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-border-leaf1",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.13",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::16",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:85:72:3a",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-border-leaf1",
+        "clab-node-longname": "clab-evpnl3gw-dc1-border-leaf1",
+        "clab-node-name": "dc1-border-leaf1",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-border-leaf2": {
+      "index": "1",
+      "shortname": "dc1-border-leaf2",
+      "longname": "clab-evpnl3gw-dc1-border-leaf2",
+      "fqdn": "dc1-border-leaf2.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-border-leaf2",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.14",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::9",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:7d:fe:f1",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-border-leaf2",
+        "clab-node-longname": "clab-evpnl3gw-dc1-border-leaf2",
+        "clab-node-name": "dc1-border-leaf2",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-client1": {
+      "index": "2",
+      "shortname": "dc1-client1",
+      "longname": "clab-evpnl3gw-dc1-client1",
+      "fqdn": "dc1-client1.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client1",
+      "kind": "linux",
+      "image": "alpine-host",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.111",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::18",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client1",
+        "clab-node-longname": "clab-evpnl3gw-dc1-client1",
+        "clab-node-name": "dc1-client1",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-client2": {
+      "index": "3",
+      "shortname": "dc1-client2",
+      "longname": "clab-evpnl3gw-dc1-client2",
+      "fqdn": "dc1-client2.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client2",
+      "kind": "linux",
+      "image": "alpine-host",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.112",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::a",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client2",
+        "clab-node-longname": "clab-evpnl3gw-dc1-client2",
+        "clab-node-name": "dc1-client2",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-client3": {
+      "index": "4",
+      "shortname": "dc1-client3",
+      "longname": "clab-evpnl3gw-dc1-client3",
+      "fqdn": "dc1-client3.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client3",
+      "kind": "linux",
+      "image": "alpine-host",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.113",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::13",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client3",
+        "clab-node-longname": "clab-evpnl3gw-dc1-client3",
+        "clab-node-name": "dc1-client3",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-client4": {
+      "index": "5",
+      "shortname": "dc1-client4",
+      "longname": "clab-evpnl3gw-dc1-client4",
+      "fqdn": "dc1-client4.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client4",
+      "kind": "linux",
+      "image": "alpine-host",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.114",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::10",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client4",
+        "clab-node-longname": "clab-evpnl3gw-dc1-client4",
+        "clab-node-name": "dc1-client4",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-client5": {
+      "index": "6",
+      "shortname": "dc1-client5",
+      "longname": "clab-evpnl3gw-dc1-client5",
+      "fqdn": "dc1-client5.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client5",
+      "kind": "linux",
+      "image": "alpine",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.115",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::17",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-client5",
+        "clab-node-longname": "clab-evpnl3gw-dc1-client5",
+        "clab-node-name": "dc1-client5",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-leaf1a": {
+      "index": "7",
+      "shortname": "dc1-leaf1a",
+      "longname": "clab-evpnl3gw-dc1-leaf1a",
+      "fqdn": "dc1-leaf1a.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-leaf1a",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.101",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::19",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:44:9b:5d",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-leaf1a",
+        "clab-node-longname": "clab-evpnl3gw-dc1-leaf1a",
+        "clab-node-name": "dc1-leaf1a",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-leaf1b": {
+      "index": "8",
+      "shortname": "dc1-leaf1b",
+      "longname": "clab-evpnl3gw-dc1-leaf1b",
+      "fqdn": "dc1-leaf1b.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-leaf1b",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.102",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::5",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:b7:6f:09",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-leaf1b",
+        "clab-node-longname": "clab-evpnl3gw-dc1-leaf1b",
+        "clab-node-name": "dc1-leaf1b",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-leaf2a": {
+      "index": "9",
+      "shortname": "dc1-leaf2a",
+      "longname": "clab-evpnl3gw-dc1-leaf2a",
+      "fqdn": "dc1-leaf2a.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-leaf2a",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.103",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::15",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:44:ba:79",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-leaf2a",
+        "clab-node-longname": "clab-evpnl3gw-dc1-leaf2a",
+        "clab-node-name": "dc1-leaf2a",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-leaf2b": {
+      "index": "10",
+      "shortname": "dc1-leaf2b",
+      "longname": "clab-evpnl3gw-dc1-leaf2b",
+      "fqdn": "dc1-leaf2b.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-leaf2b",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.104",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::7",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:25:02:ac",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-leaf2b",
+        "clab-node-longname": "clab-evpnl3gw-dc1-leaf2b",
+        "clab-node-name": "dc1-leaf2b",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-spine1": {
+      "index": "11",
+      "shortname": "dc1-spine1",
+      "longname": "clab-evpnl3gw-dc1-spine1",
+      "fqdn": "dc1-spine1.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-spine1",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.11",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::8",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:ef:ee:06",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-spine1",
+        "clab-node-longname": "clab-evpnl3gw-dc1-spine1",
+        "clab-node-name": "dc1-spine1",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc1-spine2": {
+      "index": "12",
+      "shortname": "dc1-spine2",
+      "longname": "clab-evpnl3gw-dc1-spine2",
+      "fqdn": "dc1-spine2.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-spine2",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.12",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::1a",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:47:6c:21",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc1-spine2",
+        "clab-node-longname": "clab-evpnl3gw-dc1-spine2",
+        "clab-node-name": "dc1-spine2",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-border-leaf1": {
+      "index": "13",
+      "shortname": "dc2-border-leaf1",
+      "longname": "clab-evpnl3gw-dc2-border-leaf1",
+      "fqdn": "dc2-border-leaf1.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-border-leaf1",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.23",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::12",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:b2:39:6f",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-border-leaf1",
+        "clab-node-longname": "clab-evpnl3gw-dc2-border-leaf1",
+        "clab-node-name": "dc2-border-leaf1",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-border-leaf2": {
+      "index": "14",
+      "shortname": "dc2-border-leaf2",
+      "longname": "clab-evpnl3gw-dc2-border-leaf2",
+      "fqdn": "dc2-border-leaf2.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-border-leaf2",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.24",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::d",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:62:01:27",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-border-leaf2",
+        "clab-node-longname": "clab-evpnl3gw-dc2-border-leaf2",
+        "clab-node-name": "dc2-border-leaf2",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-client1": {
+      "index": "15",
+      "shortname": "dc2-client1",
+      "longname": "clab-evpnl3gw-dc2-client1",
+      "fqdn": "dc2-client1.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-client1",
+      "kind": "linux",
+      "image": "alpine-host",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.131",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::2",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-client1",
+        "clab-node-longname": "clab-evpnl3gw-dc2-client1",
+        "clab-node-name": "dc2-client1",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-client2": {
+      "index": "16",
+      "shortname": "dc2-client2",
+      "longname": "clab-evpnl3gw-dc2-client2",
+      "fqdn": "dc2-client2.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-client2",
+      "kind": "linux",
+      "image": "alpine-host",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.132",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::1b",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-client2",
+        "clab-node-longname": "clab-evpnl3gw-dc2-client2",
+        "clab-node-name": "dc2-client2",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-client3": {
+      "index": "17",
+      "shortname": "dc2-client3",
+      "longname": "clab-evpnl3gw-dc2-client3",
+      "fqdn": "dc2-client3.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-client3",
+      "kind": "linux",
+      "image": "alpine-host",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.133",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::3",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-client3",
+        "clab-node-longname": "clab-evpnl3gw-dc2-client3",
+        "clab-node-name": "dc2-client3",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-client4": {
+      "index": "18",
+      "shortname": "dc2-client4",
+      "longname": "clab-evpnl3gw-dc2-client4",
+      "fqdn": "dc2-client4.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-client4",
+      "kind": "linux",
+      "image": "alpine-host",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.100.100.134",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::4",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-client4",
+        "clab-node-longname": "clab-evpnl3gw-dc2-client4",
+        "clab-node-name": "dc2-client4",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-leaf1a": {
+      "index": "19",
+      "shortname": "dc2-leaf1a",
+      "longname": "clab-evpnl3gw-dc2-leaf1a",
+      "fqdn": "dc2-leaf1a.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-leaf1a",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.121",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::b",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:a3:49:36",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-leaf1a",
+        "clab-node-longname": "clab-evpnl3gw-dc2-leaf1a",
+        "clab-node-name": "dc2-leaf1a",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-leaf1b": {
+      "index": "20",
+      "shortname": "dc2-leaf1b",
+      "longname": "clab-evpnl3gw-dc2-leaf1b",
+      "fqdn": "dc2-leaf1b.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-leaf1b",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.122",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::11",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:94:18:61",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-leaf1b",
+        "clab-node-longname": "clab-evpnl3gw-dc2-leaf1b",
+        "clab-node-name": "dc2-leaf1b",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-leaf2a": {
+      "index": "21",
+      "shortname": "dc2-leaf2a",
+      "longname": "clab-evpnl3gw-dc2-leaf2a",
+      "fqdn": "dc2-leaf2a.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-leaf2a",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.123",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::c",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:f2:b2:be",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-leaf2a",
+        "clab-node-longname": "clab-evpnl3gw-dc2-leaf2a",
+        "clab-node-name": "dc2-leaf2a",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-leaf2b": {
+      "index": "22",
+      "shortname": "dc2-leaf2b",
+      "longname": "clab-evpnl3gw-dc2-leaf2b",
+      "fqdn": "dc2-leaf2b.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-leaf2b",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.124",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::6",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:8e:61:52",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-leaf2b",
+        "clab-node-longname": "clab-evpnl3gw-dc2-leaf2b",
+        "clab-node-name": "dc2-leaf2b",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-spine1": {
+      "index": "23",
+      "shortname": "dc2-spine1",
+      "longname": "clab-evpnl3gw-dc2-spine1",
+      "fqdn": "dc2-spine1.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-spine1",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.21",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::e",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:93:bf:af",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-spine1",
+        "clab-node-longname": "clab-evpnl3gw-dc2-spine1",
+        "clab-node-name": "dc2-spine1",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "dc2-spine2": {
+      "index": "24",
+      "shortname": "dc2-spine2",
+      "longname": "clab-evpnl3gw-dc2-spine2",
+      "fqdn": "dc2-spine2.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-spine2",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.22",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::14",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:56:b1:89",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/dc2-spine2",
+        "clab-node-longname": "clab-evpnl3gw-dc2-spine2",
+        "clab-node-name": "dc2-spine2",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    },
+    "wan": {
+      "index": "25",
+      "shortname": "wan",
+      "longname": "clab-evpnl3gw-wan",
+      "fqdn": "wan.evpnl3gw.io",
+      "group": "",
+      "labdir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/wan",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.30",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "2001:172:100:100::f",
+      "mgmt-ipv6-prefix-length": 80,
+      "mac-address": "00:1c:73:9f:96:ed",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e8b00ee36458",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/clab-evpnl3gw/wan",
+        "clab-node-longname": "clab-evpnl3gw-wan",
+        "clab-node-name": "wan",
+        "clab-node-type": "",
+        "clab-owner": "jamie-bowling",
+        "clab-topo-file": "/home/jamie-bowling/linux-training/avd-cEOS-Lab/labs/evpn/avd_dual_dc_l3_gw/topology.yaml",
+        "containerlab": "evpnl3gw"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1a",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:7b:d1:c2",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-spine1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:c4:52:16",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1b",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:87:4d:15",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-spine1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:bf:fa:e3",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2a",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:45:3d:e5",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-spine1",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:47:69:dd",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2b",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:2c:45:63",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-spine1",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:d0:d6:e5",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1a",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:39:bb:80",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-spine2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:03:63:06",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1b",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:24:f7:9b",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-spine2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:57:cf:f5",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2a",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:36:24:f4",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-spine2",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:12:65:d4",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2b",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:31:c4:24",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-spine2",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:84:33:93",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1a",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:fc:b5:e1",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-leaf1b",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:9a:38:19",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1a",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:b7:9d:0e",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-leaf1b",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:0d:23:7e",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2a",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:35:17:0c",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-leaf2b",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:ae:1c:77",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2a",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:4c:55:8a",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-leaf2b",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:95:6a:c4",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-spine1",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:86:32:52",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-border-leaf1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:09:15:36",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-spine2",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:8c:5c:40",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-border-leaf1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:9b:92:fe",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-spine1",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:ce:2d:1d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-border-leaf2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:11:a0:cf",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-spine2",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:a0:ca:cc",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-border-leaf2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:20:20:85",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-border-leaf1",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:39:eb:f5",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-border-leaf2",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:86:60:92",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-border-leaf1",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:37:3c:c5",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-border-leaf2",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:9b:5d:58",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1a",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:b8:2f:c2",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-client1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:29:30:65",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1b",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:70:6b:81",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-client1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:ab:f4:bc",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1a",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:79:3d:22",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-client2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:2a:3d:f9",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf1b",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:87:8b:c5",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-client2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:ff:63:d1",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2a",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:94:ea:72",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-client3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:77:ad:01",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2b",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:c6:50:75",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-client3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:46:04:5b",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2a",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:be:d7:19",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-client4",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:72:c2:37",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-leaf2b",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:9f:35:af",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc1-client4",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:4f:9a:6c",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1a",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:35:ae:e9",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-spine1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:9a:8f:b0",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1b",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:af:68:2c",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-spine1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:8a:c6:56",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2a",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:34:0d:d4",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-spine1",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:3c:bd:4c",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2b",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:c4:85:21",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-spine1",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:39:94:b9",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1a",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:04:01:9a",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-spine2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:f0:fb:d3",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1b",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:f4:bb:bd",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-spine2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:2d:7b:5f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2a",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:76:a1:de",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-spine2",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:90:a8:db",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2b",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:eb:c7:30",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-spine2",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:14:18:d8",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1a",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:a9:90:42",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-leaf1b",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:5a:ee:20",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1a",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:6b:01:0d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-leaf1b",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:d9:e4:23",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2a",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:b5:88:e3",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-leaf2b",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:c3:93:02",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2a",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:62:60:da",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-leaf2b",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:c2:e5:8f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-spine1",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:bf:39:e7",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-border-leaf1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:75:34:c4",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-spine2",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:e6:f5:8d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-border-leaf1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:01:63:58",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-spine1",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:9b:1a:ba",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-border-leaf2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:7d:90:f6",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-spine2",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:ab:f7:22",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-border-leaf2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:f9:ff:28",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-border-leaf1",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:17:3e:6f",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-border-leaf2",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:02:08:78",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-border-leaf1",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:32:45:8e",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-border-leaf2",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:f5:7b:4e",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1a",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:22:42:89",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-client1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:6e:d6:85",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1b",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:e8:1a:48",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-client1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:e0:de:7d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1a",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:00:e2:42",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-client2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:b2:20:e5",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf1b",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:03:42:2b",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-client2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:ba:59:ff",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2a",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:90:0b:fa",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-client3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:fb:4e:69",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2b",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:2e:94:d7",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-client3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:c3:0c:5d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2a",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:a0:fa:2c",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-client4",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:2c:fc:45",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-leaf2b",
+          "interface": "eth6",
+          "mac": "aa:c1:ab:99:25:5f",
+          "peer": "z"
+        },
+        "z": {
+          "node": "dc2-client4",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:08:cf:fd",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-border-leaf1",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:5f:e1:55",
+          "peer": "z"
+        },
+        "z": {
+          "node": "wan",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:34:6b:e9",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc1-border-leaf2",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:17:24:f5",
+          "peer": "z"
+        },
+        "z": {
+          "node": "wan",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:a8:86:26",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-border-leaf1",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:32:cf:08",
+          "peer": "z"
+        },
+        "z": {
+          "node": "wan",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:bd:60:46",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dc2-border-leaf2",
+          "interface": "eth5",
+          "mac": "aa:c1:ab:59:4f:0f",
+          "peer": "z"
+        },
+        "z": {
+          "node": "wan",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:63:9e:48",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

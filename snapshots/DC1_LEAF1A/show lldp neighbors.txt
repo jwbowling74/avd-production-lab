@@ -1,0 +1,30 @@
+Last table change time   : 0:00:42 ago
+Number of table inserts  : 1404
+Number of table deletes  : 1382
+Number of table drops    : 0
+Number of table age-outs : 1379
+
+Port          Neighbor Device ID       Neighbor Port ID    TTL
+---------- ------------------------ ---------------------- ---
+Et1           DC1_SPINE1               Ethernet1           120
+Et2           DC1_SPINE2               Ethernet1           120
+Et3           DC1_LEAF1B               Ethernet3           120
+Et4           DC1_LEAF1B               Ethernet4           120
+Et5           dc1-client1              aac1.ab29.3065      120
+Et6           dc1-client2              aac1.ab2a.3df9      120
+Ma0           dc2-client1              ca06.92fb.3403      120
+Ma0           dc2-client4              2a8e.f80d.1c11      120
+Ma0           dc1-client2              d603.3e81.e526      120
+Ma0           dc1-client4              e602.58bc.a67e      120
+Ma0           dc2-client3              5e1f.187b.edec      120
+Ma0           dc1-client1              722d.54c5.2cf8      120
+Ma0           dc1-client3              62e6.71ff.f30e      120
+Ma0           dc2-client2              ca85.9336.a035      120
+Ma0           DC1_LEAF1B               Management0         120
+Ma0           DC2_BORDER_LEAF1         Management0         120
+Ma0           DC1_BORDER_LEAF2         Management0         120
+Ma0           DC2_SPINE2               Management0         120
+Ma0           DC1_SPINE1               Management0         120
+Ma0           DC2_LEAF1A               Management0         120
+Ma0           DC2_BORDER_LEAF2         Management0         120
+Ma0           DC1_BORDER_LEAF1         Management0         120

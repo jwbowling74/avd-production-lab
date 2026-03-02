@@ -1,0 +1,59 @@
+! The checkpoint file saved at Thu Feb 12 15:57:39 2026 by admin
+! device: dc1-leaf2b (cEOSLab, EOS-4.32.0F-36401836.4320F (engineering build))
+!
+no aaa root
+!
+username admin privilege 15 role network-admin secret sha512 $6$wq8P79eZFsoFGEsx$QUqk.u/4hYSY3OGCH7L0T/JT0YnHDN6Qcoh0nh7eoGYU/UDzqS/sVSDnkcZBxCAD.xeg/elZVd6S4RgJJgXB5.
+!
+transceiver qsfp default-mode 4x10G
+!
+service routing protocols model multi-agent
+!
+hostname dc1-leaf2b
+!
+spanning-tree mode mstp
+!
+system l1
+   unsupported speed action error
+   unsupported error-correction action error
+!
+vrf instance MGMT
+!
+management api http-commands
+   protocol https ssl profile eAPI
+   no shutdown
+   !
+   vrf MGMT
+      no shutdown
+!
+management security
+   ssl profile eAPI
+      cipher-list HIGH:!eNULL:!aNULL:!MD5:!ADH:!ANULL
+      certificate eAPI.crt key eAPI.key
+!
+interface Ethernet1
+!
+interface Ethernet2
+!
+interface Ethernet3
+!
+interface Ethernet4
+!
+interface Ethernet5
+!
+interface Ethernet6
+!
+interface Management0
+   description oob_management
+   vrf MGMT
+   ip address 172.100.100.104/24
+   ipv6 address 2001:172:100:100::12/80
+!
+no ip routing
+no ip routing vrf MGMT
+!
+ip route vrf MGMT 0.0.0.0/0 172.100.100.1
+!
+ipv6 route vrf MGMT ::/0 2001:172:100:100::1
+!
+end

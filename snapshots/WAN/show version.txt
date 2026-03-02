@@ -1,0 +1,19 @@
+Arista cEOSLab
+Hardware version: 
+Serial number: 03208C6F40E748953250FA3E2970C68D
+Hardware MAC address: 001c.738e.8aef
+System MAC address: 001c.738e.8aef
+
+Software image version: 4.32.0F-36401836.4320F (engineering build)
+Architecture: x86_64
+Internal build version: 4.32.0F-36401836.4320F
+Internal build ID: e97bbe15-478c-45d1-84fa-332db23aef84
+Image format version: 1.0
+Image optimization: None
+
+cEOS tools version: (unknown)
+Kernel version: 6.14.0-37-generic
+
+Uptime: 18 minutes
+Total memory: 32636864 kB
+Free memory: 4731968 kB

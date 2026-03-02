@@ -1,0 +1,46 @@
+{
+  "freeTextAnnotations": [],
+  "freeShapeAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "dc2-leaf2b",
+      "position": {
+        "x": 343,
+        "y": 133
+      }
+    },
+    {
+      "id": "dc2-client4",
+      "position": {
+        "x": 301,
+        "y": 7
+      }
+    },
+    {
+      "id": "dc2-client3",
+      "position": {
+        "x": 217,
+        "y": 91
+      }
+    },
+    {
+      "id": "dc2-border-leaf1",
+      "position": {
+        "x": 371,
+        "y": 175
+      }
+    },
+    {
+      "id": "dc2-spine2",
+      "position": {
+        "x": 343,
+        "y": 175
+      }
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {}
+}

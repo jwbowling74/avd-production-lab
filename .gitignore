@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Ansible
+*.retry
+
+# Generated configs
+intended/
+documentation/
+
+# Logs
+*.log
+
+# OS
+.DS_Store

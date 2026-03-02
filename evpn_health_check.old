@@ -1,0 +1,63 @@
+from netmiko import ConnectHandler
+import re
+
+# Define your inventory
+inventory = {
+    "devices": [
+        {"name": "DC1_SPINE1", "host": "172.100.100.11", "device_type": "arista_eos", "username": "admin", "password": "admin"},
+        {"name": "DC1_SPINE2", "host": "172.100.100.12", "device_type": "arista_eos", "username": "admin", "password": "admin"},
+        {"name": "DC2_SPINE1", "host": "172.100.100.21", "device_type": "arista_eos", "username": "admin", "password": "admin"},
+        {"name": "DC2_SPINE2", "host": "172.100.100.22", "device_type": "arista_eos", "username": "admin", "password": "admin"},
+    ]
+}
+
+def parse_bgp_summary(output):
+    """Parse BGP summary output and return a list of dicts"""
+    peers = []
+    lines = output.splitlines()
+    for line in lines:
+        # Skip headers
+        if re.match(r"^Neighbor\s+AS", line):
+            continue
+        match = re.match(r"(\S+)\s+(\d+)\s+(\S+)\s+\S+\s+\S+\s+\S+\s+\S+\s+\S+", line)
+        if match:
+            peer_ip, peer_as, state = match.groups()
+            peers.append({"neighbor": peer_ip, "as": peer_as, "state": state})
+    return peers
+
+def parse_vxlan_status(output):
+    """Check VXLAN1 interface status"""
+    if "up" in output.lower():
+        return "UP ✅"
+    else:
+        return "DOWN ❌"
+
+print("\n===== EVPN FABRIC HEALTH CHECK =====\n")
+
+for device in inventory["devices"]:
+    print(f"Connecting to {device['name']} ({device['host']})...\n")
+    try:
+        conn = ConnectHandler(
+            device_type=device["device_type"],
+            host=device["host"],
+            username=device["username"],
+            password=device["password"]
+        )
+        print("✅ SSH Connection Successful")
+
+        # Check BGP Summary
+        bgp_output = conn.send_command("show bgp summary")
+        peers = parse_bgp_summary(bgp_output)
+        print("\n--- BGP Neighbors ---")
+        for peer in peers:
+            status = "✅ Established" if peer["state"].lower() == "established" else f"❌ {peer['state']}"
+            print(f"{peer['neighbor']} (AS{peer['as']}): {status}")
+
+        # Check VXLAN1
+        vxlan_output = conn.send_command("show interface vxlan1")
+        vxlan_status = parse_vxlan_status(vxlan_output)
+        print(f"\n--- VXLAN1 Status: {vxlan_status}\n")
+
+        conn.disconnect()
+    except Exception as e:
+        print(f"❌ Connection or command failed: {e}\n")
